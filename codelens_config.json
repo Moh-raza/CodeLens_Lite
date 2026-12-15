@@ -1,0 +1,8 @@
+{
+  "long_method_lines": 30,
+  "complexity": 10,
+  "god_class_methods": 15,
+  "god_class_loc": 400,
+  "high_coupling_imports": 8,
+  "duplicate_block_lines": 5
+}
